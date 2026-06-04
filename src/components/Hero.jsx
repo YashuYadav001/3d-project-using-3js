@@ -63,7 +63,7 @@ export default function Hero() {
         {/* Heading */}
         <div className="overflow-hidden">
           <h1 className="hero-title text-6xl md:text-8xl lg:text-[10rem] font-black leading-none">
-            XFLEX
+            Yash
           </h1>
         </div>
 
